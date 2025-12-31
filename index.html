@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Institut de Formation Professionnelle Le Succès - Plus de 25 formations professionnelles à Douala, Cameroun">
+    <title>IFPS Le Succès - Institut de Formation Professionnelle à Douala</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Configuration personnalisée Tailwind */
+        @layer base {
+            body {
+                font-family: 'Inter', sans-serif;
+            }
+            h1, h2, h3, h4, h5, h6 {
+                font-family: 'Poppins', sans-serif;
+            }
+        }
+        
+        /* Couleurs personnalisées IFPS */
+        :root {
+            --ifps-yellow: #FDB913;
+            --ifps-blue: #00A8E1;
+            --ifps-red: #B83A3A;
+        }
+        
+        /* Animation smooth pour le menu mobile */
+        .mobile-menu {
+            transition: max-height 0.3s ease-in-out;
+            max-height: 0;
+            overflow: hidden;
+        }
+        
+        .mobile-menu.active {
+            max-height: 500px;
+        }
+        
+        /* Animation au survol */
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+        
+        /* Style du hero */
+        .hero-gradient {
+            background: linear-gradient(135deg, #00A8E1 0%, #0088b8 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    
+    <!-- ==================== HEADER ==================== -->
+    <header class="bg-white shadow-md sticky top-0 z-50   flex justify-content items-center">
+        <div class="container mx-auto px-4">
+            <nav class="flex items-center justify-between py-4">
+                
+                <!-- Logo -->
+               
+                    <div class=" text-white font-bold text-2xl px-4 py-2 rounded-lg  h-12 w-24 flex justify-left items-center  ">
+                       <img src="/assets/images/logo/WhatsApp Image 2025-12-29 at 11.42.17 (1).jpeg"  alt="">
+                    </div>
+            
+                
+                <!-- Menu Desktop -->
+                <div class="hidden lg:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-[#00A8E1] font-medium transition">Accueil</a>
+                    
+                    <!-- Menu déroulant Formations -->
+                    <div class="relative group">
+                        <button class="text-gray-700 hover:text-[#00A8E1] font-medium flex items-center transition">
+                            Formations
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </button>
+                        <div class="absolute left-0 mt-2 w-64 bg-white rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300">
+                            <a href="formations-techniques.html" class="block px-4 py-3 text-gray-700 hover:bg-[#FDB913] hover:text-white transition rounded-t-lg">Formations Techniques</a>
+                            <a href="formations-paramedicales.html" class="block px-4 py-3 text-gray-700 hover:bg-[#B83A3A] hover:text-white transition">Formations Paramédicales</a>
+                            <a href="formations-gestion.html" class="block px-4 py-3 text-gray-700 hover:bg-[#00A8E1] hover:text-white transition rounded-b-lg">Gestion & Informatique</a>
+                        </div>
+                    </div>
+                    
+                    <a href="about.html" class="text-gray-700 hover:text-[#00A8E1] font-medium transition">À propos</a>
+                    <a href="contact.html" class="text-gray-700 hover:text-[#00A8E1] font-medium transition">Contact</a>
+                    
+                    <!-- Bouton CTA -->
+                    <a href="contact.html" class="bg-[#FDB913] text-white px-6 py-2 rounded-lg font-semibold hover:bg-[#e5a510] transition shadow-md">
+                        S'inscrire
+                    </a>
+                </div>
+                
+                <!-- Menu Hamburger Mobile -->
+                <button id="mobile-menu-btn" class="lg:hidden text-gray-700 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </nav>
+            
+            <!-- Menu Mobile -->
+            <div id="mobile-menu" class="mobile-menu lg:hidden bg-gray-50 rounded-lg mb-4">
+                <a href="index.html" class="block px-4 py-3 text-gray-700 hover:bg-[#00A8E1] hover:text-white transition">Accueil</a>
+                <div class="px-4 py-2 text-gray-500 text-sm font-semibold">Formations</div>
+                <a href="formations-techniques.html" class="block px-6 py-2 text-gray-600 hover:bg-[#FDB913] hover:text-white transition">Techniques</a>
+                <a href="formations-paramedicales.html" class="block px-6 py-2 text-gray-600 hover:bg-[#B83A3A] hover:text-white transition">Paramédicales</a>
+                <a href="formations-gestion.html" class="block px-6 py-2 text-gray-600 hover:bg-[#00A8E1] hover:text-white transition">Gestion & Informatique</a>
+                <a href="about.html" class="block px-4 py-3 text-gray-700 hover:bg-[#00A8E1] hover:text-white transition">À propos</a>
+                <a href="contact.html" class="block px-4 py-3 text-gray-700 hover:bg-[#00A8E1] hover:text-white transition">Contact</a>
+                <a href="contact.html" class="block mx-4 my-3 text-center bg-[#FDB913] text-white px-6 py-2 rounded-lg font-semibold">S'inscrire</a>
+            </div>
+        </div>
+    </header>
+    
+    <!-- ==================== SECTION HERO ==================== -->
+    <section class="hero-gradient text-white py-20 md:py-32">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
+                    Votre Avenir Professionnel Commence Ici
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 text-blue-50">
+                    Plus de 25 formations professionnelles reconnues par le Ministère de l'Emploi
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <a href="contact.html" class="bg-[#FDB913] text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-[#e5a510] transition shadow-lg hover-lift w-full sm:w-auto">
+                        S'inscrire Maintenant
+                    </a>
+                    <a href="#formations" class="bg-white text-[#00A8E1] px-8 py-4 rounded-lg text-lg font-semibold hover:bg-gray-100 transition shadow-lg hover-lift w-full sm:w-auto">
+                        Découvrir nos Formations
+                    </a>
+                </div>
+                <p class="mt-8 text-blue-100 text-lg">
+                    📅 Rentrée académique : <span class="font-bold text-[#FDB913]">5 Janvier 2026</span>
+                </p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== PRÉSENTATION DE L'INSTITUT ==================== -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">
+                    Bienvenue à l'IFPS "Le Succès"
+                </h2>
+                <div class="space-y-4 text-gray-600 text-lg leading-relaxed">
+                    <p>
+                        L'Institut de Formation Professionnelle "Le Succès" (IFPS) est un établissement reconnu par le Ministère de l'Emploi et de la Formation Professionnelle du Cameroun. Depuis sa création, l'IFPS forme des centaines de jeunes aux métiers techniques, paramédicaux et de gestion.
+                    </p>
+                    <p>
+                        Notre mission est de fournir une formation professionnelle de qualité qui répond aux besoins du marché de l'emploi camerounais. Nous offrons des programmes pratiques et théoriques qui préparent nos étudiants à exceller dans leurs carrières respectives.
+                    </p>
+                    <p>
+                        Avec des diplômes reconnus (AQP, CQP, DQP) et des formateurs expérimentés, nous nous engageons à faire de chaque étudiant un professionnel compétent et confiant.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== CATÉGORIES DE FORMATIONS ==================== -->
+    <section id="formations" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 text-center mb-12">
+                Nos Domaines de Formation
+            </h2>
+            
+            <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                
+                <!-- Formation Technique -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift">
+                    <div class="bg-gradient-to-br from-[#FDB913] to-[#e5a510] p-6 text-white">
+                        <div class="text-5xl mb-4">🚜</div>
+                        <h3 class="text-2xl font-bold">Formations Techniques</h3>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600 mb-4">
+                            8 formations en conduite d'engins lourds : pelle excavatrice, bulldozer, grues, et plus encore.
+                        </p>
+                        <ul class="space-y-2 mb-6 text-gray-700">
+                            <li class="flex items-start">
+                                <span class="text-[#FDB913] mr-2">✓</span>
+                                Formation pratique et théorique
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-[#FDB913] mr-2">✓</span>
+                                Certification professionnelle
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-[#FDB913] mr-2">✓</span>
+                                Débouchés garantis
+                            </li>
+                        </ul>
+                        <a href="formations-techniques.html" class="block text-center bg-[#FDB913] text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#e5a510] transition">
+                            En savoir plus
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Formation Paramédicale -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift">
+                    <div class="bg-gradient-to-br from-[#B83A3A] to-[#9a2f2f] p-6 text-white">
+                        <div class="text-5xl mb-4">⚕️</div>
+                        <h3 class="text-2xl font-bold">Formations Paramédicales</h3>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600 mb-4">
+                            7 formations médicales : auxiliaire de vie, soins infirmiers, délégué médical, et plus.
+                        </p>
+                        <ul class="space-y-2 mb-6 text-gray-700">
+                            <li class="flex items-start">
+                                <span class="text-[#B83A3A] mr-2">✓</span>
+                                Durée : 1 an
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-[#B83A3A] mr-2">✓</span>
+                                Diplômes : AQP, CQP, DQP
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-[#B83A3A] mr-2">✓</span>
+                                Secteur en forte demande
+                            </li>
+                        </ul>
+                        <a href="formations-paramedicales.html" class="block text-center bg-[#B83A3A] text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#9a2f2f] transition">
+                            En savoir plus
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Formation Gestion & IT -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift">
+                    <div class="bg-gradient-to-br from-[#00A8E1] to-[#0088b8] p-6 text-white">
+                        <div class="text-5xl mb-4">💼</div>
+                        <h3 class="text-2xl font-bold">Gestion & Informatique</h3>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600 mb-4">
+                            16 formations en gestion d'entreprise et technologies informatiques modernes.
+                        </p>
+                        <ul class="space-y-2 mb-6 text-gray-700">
+                            <li class="flex items-start">
+                                <span class="text-[#00A8E1] mr-2">✓</span>
+                                Comptabilité, RH, Logistique
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-[#00A8E1] mr-2">✓</span>
+                                Développement web et logiciel
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-[#00A8E1] mr-2">✓</span>
+                                Marketing digital
+                            </li>
+                        </ul>
+                        <a href="formations-gestion.html" class="block text-center bg-[#00A8E1] text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#0088b8] transition">
+                            En savoir plus
+                        </a>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== CHIFFRES CLÉS ==================== -->
+    <section class="py-16 bg-gradient-to-r from-[#00A8E1] to-[#0088b8] text-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">
+                L'IFPS en Chiffres
+            </h2>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-5xl mx-auto">
+                <div class="text-center">
+                    <div class="text-5xl md:text-6xl font-bold mb-2 text-[#FDB913]">25+</div>
+                    <div class="text-lg md:text-xl">Formations Professionnelles</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-5xl md:text-6xl font-bold mb-2 text-[#FDB913]">3</div>
+                    <div class="text-lg md:text-xl">Grands Domaines</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-5xl md:text-6xl font-bold mb-2 text-[#FDB913]">100%</div>
+                    <div class="text-lg md:text-xl">Diplômes Reconnus</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-5xl md:text-6xl font-bold mb-2 text-[#FDB913]">1000+</div>
+                    <div class="text-lg md:text-xl">Étudiants Formés</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== GALERIE PHOTOS ==================== -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 text-center mb-12">
+                Notre Campus & Nos Équipements
+            </h2>
+            
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-4 max-w-6xl mx-auto">
+                <!-- Image 1 - Salle de classe -->
+                <div class="relative overflow-hidden rounded-lg shadow-lg hover-lift h-64 bg-gradient-to-br from-blue-100 to-blue-200 flex items-center justify-center">
+                    <div class="text-center p-6">
+                        <div class="text-6xl mb-3">
+                <img src="/assets/images/logo/WhatsApp Image 2025-12-29 at 11.42.14 (1).jpeg" alt="">
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Image 2 - Engins -->
+                <div class="relative overflow-hidden rounded-lg shadow-lg hover-lift h-64 bg-gradient-to-br from-yellow-100 to-yellow-200 flex items-center justify-center">
+                    <div class="text-center p-6">
+                        <div class="text-6xl mb-3">
+                            <img src="assets/images/logo/WhatsApp Image 2025-12-29 at 11.42.15 (1).jpeg" alt="">
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Image 3 - Laboratoire médical -->
+                <div class="relative overflow-hidden rounded-lg shadow-lg hover-lift h-64 bg-gradient-to-br from-red-100 to-red-200 flex items-center justify-center">
+                    <div class="text-center p-6">
+                        <div class="text-6xl mb-3">
+                            <img src="assets/images/logo/WhatsApp Image 2025-12-29 at 11.42.13.jpeg" alt="">
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Image 4 - Salle informatique -->
+                <div class="relative overflow-hidden rounded-lg shadow-lg hover-lift h-64 bg-gradient-to-br from-green-100 to-green-200 flex items-center justify-center">
+                    <div class="text-center p-6">
+                        <div class="text-6xl mb-3">
+                            <img src="assets/images/logo/WhatsApp Image 2025-12-29 at 11.42.14.jpeg" alt="">
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Image 5 - Bibliothèque -->
+                <div class="relative overflow-hidden rounded-lg shadow-lg hover-lift h-64 bg-gradient-to-br from-purple-100 to-purple-200 flex items-center justify-center">
+                    <div class="text-center p-6">
+                        <div class="text-6xl mb-3">
+                            <img src="assets/images/logo/WhatsApp Image 2025-12-29 at 11.42.15.jpeg" alt="">
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Image 6 - Campus -->
+                <div class="relative overflow-hidden rounded-lg shadow-lg hover-lift h-64 bg-gradient-to-br from-indigo-100 to-indigo-200 flex items-center justify-center">
+                    <div class="text-center p-6">
+                        <div class="text-6xl mb-3">
+                            <img src="assets/images/logo/WhatsApp Image 2025-12-29 at 11.42.17.jpeg" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== APPEL À L'ACTION ==================== -->
+    <section class="py-16 bg-gradient-to-r from-[#FDB913] to-[#e5a510]">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto text-center text-white">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">
+                    Prêt à Démarrer Votre Formation ?
+                </h2>
+                <p class="text-xl mb-8">
+                    Ne manquez pas la rentrée du 5 janvier 2026. Les inscriptions sont ouvertes !
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="contact.html" class="bg-white text-[#FDB913] px-8 py-4 rounded-lg text-lg font-semibold hover:bg-gray-100 transition shadow-lg hover-lift">
+                        S'inscrire Maintenant
+                    </a>
+                    <a href="tel:+237679409853" class="bg-[#00A8E1] text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-[#0088b8] transition shadow-lg hover-lift">
+                        📞 Nous Appeler
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-gray-900 text-gray-300 pt-12 pb-6">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                
+                <!-- Logo et slogan -->
+                <div>
+                    <div class="bg-gradient-to-r from-[#FDB913] to-[#00A8E1] text-white font-bold text-2xl px-4 py-2 rounded-lg inline-block mb-4">
+                        IFPS
+                    </div>
+                    <p class="text-gray-400 mb-4">
+                        Le Succès à portée de main
+                    </p>
+                    <p class="text-sm text-gray-500">
+                        Institut de Formation Professionnelle reconnu par le Ministère de l'Emploi
+                    </p>
+                </div>
+                
+                <!-- Liens rapides -->
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-4">Liens Rapides</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="hover:text-[#FDB913] transition">Accueil</a></li>
+                        <li><a href="formations-techniques.html" class="hover:text-[#FDB913] transition">Formations Techniques</a></li>
+                        <li><a href="formations-paramedicales.html" class="hover:text-[#FDB913] transition">Formations Paramédicales</a></li>
+                        <li><a href="formations-gestion.html" class="hover:text-[#FDB913] transition">Gestion & Informatique</a></li>
+                        <li><a href="about.html" class="hover:text-[#FDB913] transition">À propos</a></li>
+                        <li><a href="contact.html" class="hover:text-[#FDB913] transition">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Formations -->
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-4">Nos Formations</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-start">
+                            <span class="text-[#FDB913] mr-2">→</span>
+                            Conduite d'Engins
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-[#B83A3A] mr-2">→</span>
+                            Soins Infirmiers
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-[#00A8E1] mr-2">→</span>
+                            Comptabilité
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-[#00A8E1] mr-2">→</span>
+                            Développement Web
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-[#00A8E1] mr-2">→</span>
+                            Marketing Digital
+                        </li>
+                        <li class="text-[#FDB913] font-semibold">+ 20 autres formations</li>
+                    </ul>
+                </div>
+                
+                <!-- Contact -->
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-4">Nous Contacter</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start">
+                            <span class="text-[#FDB913] mr-2">📍</span>
+                            <span>Douala, Marché Dakar (Maeture)<br>Cameroun</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-[#FDB913] mr-2">📞</span>
+                            <a href="tel:+237679409853" class="hover:text-[#FDB913] transition">+237 679 40 98 53</a>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-[#FDB913] mr-2">📞</span>
+                            <a href="tel:+237656081467" class="hover:text-[#FDB913] transition">+237 656 08 14 67</a>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-[#FDB913] mr-2">📅</span>
+                            <span class="font-semibold text-white">Rentrée : 5 Janvier 2026</span>
+                        </li>
+                    </ul>
+                    
+                    <!-- Boutons WhatsApp -->
+                    <div class="mt-4 space-y-2">
+                        <a href="https://wa.me/237679409853" target="_blank" class="flex items-center justify-center bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition text-sm">
+                            <span class="mr-2">💬</span> WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Séparateur -->
+            <div class="border-t border-gray-700 pt-6">
+                <div class="flex flex-col md:flex-row justify-between items-center text-sm">
+                    <p class="text-gray-500 mb-4 md:mb-0">
+                        © 2025 IFPS "Le Succès" - Tous droits réservés
+                    </p>
+                    <p class="text-gray-500">
+                        Arrêté N°006550/MINEFOP/SG/DFOP/DSGSF/CSACD/CBACN
+                    </p>
+                </div>
+                <div class="text-center mt-4 text-xs text-gray-600">
+                    <a href="#" class="hover:text-[#FDB913] transition">Mentions légales</a> | 
+                    <a href="#" class="hover:text-[#FDB913] transition">Politique de confidentialité</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        // Menu mobile toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+        });
+        
+        // Smooth scroll pour les liens d'ancre
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+        
+        // Animation au scroll (fade in)
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+        
+        // Appliquer l'animation aux cartes
+        document.querySelectorAll('.hover-lift').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+    </script>
+    
+</body>
+</html>

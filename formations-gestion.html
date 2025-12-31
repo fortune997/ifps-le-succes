@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formations en Gestion et Informatique - IFPS Le Succès">
+    <title>Formations Gestion & Informatique - IFPS Le Succès</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        @layer base {
+            body {
+                font-family: 'Inter', sans-serif;
+            }
+            h1, h2, h3, h4, h5, h6 {
+                font-family: 'Poppins', sans-serif;
+            }
+        }
+        
+        .mobile-menu {
+            transition: max-height 0.3s ease-in-out;
+            max-height: 0;
+            overflow: hidden;
+        }
+        
+        .mobile-menu.active {
+            max-height: 500px;
+        }
+        
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+        
+        .tab-button {
+            transition: all 0.3s ease;
+        }
+        
+        .tab-button.active {
+            background: linear-gradient(135deg, #00A8E1 0%, #0088b8 100%);
+            color: white;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    
+     <!-- ==================== HEADER ==================== -->
+    <header class="bg-white shadow-md sticky top-0 z-50   flex justify-content items-center">
+        <div class="container mx-auto px-4">
+            <nav class="flex items-center justify-between py-4">
+                
+                <!-- Logo -->
+               
+                    <div class=" text-white font-bold text-2xl px-4 py-2 rounded-lg  h-12 w-24 flex justify-left items-center  ">
+                       <img src="/assets/images/logo/WhatsApp Image 2025-12-29 at 11.42.17 (1).jpeg"  alt="">
+                    </div>
+            
+
+                
+                <div class="hidden lg:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-[#00A8E1] font-medium transition">Accueil</a>
+                    
+                    <div class="relative group">
+                        <button class="text-gray-700 hover:text-[#00A8E1] font-medium flex items-center transition">
+                            Formations
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </button>
+                        <div class="absolute left-0 mt-2 w-64 bg-white rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300">
+                            <a href="formations-techniques.html" class="block px-4 py-3 text-gray-700 hover:bg-[#FDB913] hover:text-white transition rounded-t-lg">Formations Techniques</a>
+                            <a href="formations-paramedicales.html" class="block px-4 py-3 text-gray-700 hover:bg-[#B83A3A] hover:text-white transition">Formations Paramédicales</a>
+                            <a href="formations-gestion.html" class="block px-4 py-3 text-gray-700 hover:bg-[#00A8E1] hover:text-white transition rounded-b-lg">Gestion & Informatique</a>
+                        </div>
+                    </div>
+                    
+                    <a href="about.html" class="text-gray-700 hover:text-[#00A8E1] font-medium transition">À propos</a>
+                    <a href="contact.html" class="text-gray-700 hover:text-[#00A8E1] font-medium transition">Contact</a>
+                    
+                    <a href="contact.html" class="bg-[#FDB913] text-white px-6 py-2 rounded-lg font-semibold hover:bg-[#e5a510] transition shadow-md">
+                        S'inscrire
+                    </a>
+                </div>
+                
+                <button id="mobile-menu-btn" class="lg:hidden text-gray-700 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </nav>
+            
+            <div id="mobile-menu" class="mobile-menu lg:hidden bg-gray-50 rounded-lg mb-4">
+                <a href="index.html" class="block px-4 py-3 text-gray-700 hover:bg-[#00A8E1] hover:text-white transition">Accueil</a>
+                <div class="px-4 py-2 text-gray-500 text-sm font-semibold">Formations</div>
+                <a href="formations-techniques.html" class="block px-6 py-2 text-gray-600 hover:bg-[#FDB913] hover:text-white transition">Techniques</a>
+                <a href="formations-paramedicales.html" class="block px-6 py-2 text-gray-600 hover:bg-[#B83A3A] hover:text-white transition">Paramédicales</a>
+                <a href="formations-gestion.html" class="block px-6 py-2 text-gray-600 hover:bg-[#00A8E1] hover:text-white transition">Gestion & Informatique</a>
+                <a href="about.html" class="block px-4 py-3 text-gray-700 hover:bg-[#00A8E1] hover:text-white transition">À propos</a>
+                <a href="contact.html" class="block px-4 py-3 text-gray-700 hover:bg-[#00A8E1] hover:text-white transition">Contact</a>
+                <a href="contact.html" class="block mx-4 my-3 text-center bg-[#FDB913] text-white px-6 py-2 rounded-lg font-semibold">S'inscrire</a>
+            </div>
+        </div>
+    </header>
+    
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="bg-gradient-to-r from-[#00A8E1] to-[#0088b8] text-white py-16 md:py-24">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <div class="text-6xl mb-6">💼</div>
+                <h1 class="text-4xl md:text-5xl font-bold mb-6">
+                    Formations Gestion & Informatique
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 text-blue-50">
+                    Préparez-vous aux métiers du futur dans le management et les technologies
+                </p>
+                <a href="contact.html" class="inline-block bg-white text-[#00A8E1] px-8 py-4 rounded-lg text-lg font-semibold hover:bg-gray-100 transition shadow-lg">
+                    S'inscrire à une Formation
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== PRÉSENTATION ==================== -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-blue-50 border-l-4 border-[#00A8E1] p-6 rounded-lg mb-12">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-4">
+                        Pourquoi choisir nos formations en Gestion et Informatique ?
+                    </h2>
+                    <p class="text-gray-700 leading-relaxed">
+                        Dans un monde de plus en plus digitalisé, les compétences en gestion d'entreprise et en technologies informatiques sont essentielles. Nos formations vous préparent aux métiers d'avenir avec des programmes actualisés, des outils modernes et des méthodes pédagogiques innovantes. Que vous souhaitiez travailler dans les ressources humaines, la comptabilité, le développement web ou le marketing digital, l'IFPS vous donne les clés du succès professionnel.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== ONGLETS GESTION / INFORMATIQUE ==================== -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 text-center mb-8">
+                Nos 16 Formations Spécialisées
+            </h2>
+            
+            <!-- Boutons d'onglets -->
+            <div class="flex justify-center mb-12">
+                <div class="inline-flex bg-white rounded-lg shadow-md p-1">
+                    <button id="tab-gestion" class="tab-button active px-6 py-3 rounded-lg font-semibold">
+                        📊 Filières Gestion (8)
+                    </button>
+                    <button id="tab-info" class="tab-button px-6 py-3 rounded-lg font-semibold text-gray-600">
+                        💻 Filières Informatique (8)
+                    </button>
+                </div>
+            </div>
+            
+            <!-- CONTENU GESTION -->
+            <div id="content-gestion" class="tab-content">
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+                    
+                    <!-- Formation 1: Secrétariat -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift">
+                        <div class="bg-gradient-to-br from-[#00A8E1] to-[#0088b8] p-6 text-white">
+                            <div class="text-5xl mb-3">📝</div>
+                            <h3 class="text-xl font-bold">Secrétariat Bureautique / Comptable</h3>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-gray-600 mb-4">
+                                Formation complète aux techniques de secrétariat moderne et comptabilité de base.
+                            </p>
+                            <ul class="space-y-2 text-sm text-gray-700">
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Bureautique Office
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Gestion administrative
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Comptabilité de base
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Formation 2: Assistant de direction -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift">
+                        <div class="bg-gradient-to-br from-[#00A8E1] to-[#0088b8] p-6 text-white">
+                            <div class="text-5xl mb-3">👔</div>
+                            <h3 class="text-xl font-bold">Assistant de Direction</h3>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-gray-600 mb-4">
+                                Devenez le bras droit des dirigeants et managers d'entreprise.
+                            </p>
+                            <ul class="space-y-2 text-sm text-gray-700">
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Organisation de réunions
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Gestion d'agenda
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Communication professionnelle
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Formation 3: Comptabilité et gestion -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift">
+                        <div class="bg-gradient-to-br from-[#00A8E1] to-[#0088b8] p-6 text-white">
+                            <div class="text-5xl mb-3">💰</div>
+                            <h3 class="text-xl font-bold">Comptabilité et Gestion</h3>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-gray-600 mb-4">
+                                Maîtrisez les techniques comptables et la gestion financière d'entreprise.
+                            </p>
+                            <ul class="space-y-2 text-sm text-gray-700">
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Comptabilité générale
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Analyse financière
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Fiscalité
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Formation 4: Douane et transit -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift">
+                        <div class="bg-gradient-to-br from-[#00A8E1] to-[#0088b8] p-6 text-white">
+                            <div class="text-5xl mb-3">🚢</div>
+                            <h3 class="text-xl font-bold">Douane et Transit</h3>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-gray-600 mb-4">
+                                Spécialisez-vous dans les opérations douanières et le commerce international.
+                            </p>
+                            <ul class="space-y-2 text-sm text-gray-700">
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Procédures douanières
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Commerce international
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Documentation d'import-export
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Formation 5: Logistique et transport -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift">
+                        <div class="bg-gradient-to-br from-[#00A8E1] to-[#0088b8] p-6 text-white">
+                            <div class="text-5xl mb-3">🚚</div>
+                            <h3 class="text-xl font-bold">Logistique et Transport</h3>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-gray-600 mb-4">
+                                Gérez efficacement la chaîne logistique et les opérations de transport.
+                            </p>
+                            <ul class="space-y-2 text-sm text-gray-700">
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Gestion des stocks
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Supply chain
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Transport et distribution
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Formation 6: Management des projets -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift">
+                        <div class="bg-gradient-to-br from-[#00A8E1] to-[#0088b8] p-6 text-white">
+                            <div class="text-5xl mb-3">📊</div>
+                            <h3 class="text-xl font-bold">Management des Projets</h3>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-gray-600 mb-4">
+                                Apprenez à planifier, coordonner et piloter des projets d'entreprise.
+                            </p>
+                            <ul class="space-y-2 text-sm text-gray-700">
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Gestion de projet
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Planification stratégique
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Suivi budgétaire
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Formation 7: Gestion des stocks -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift">
+                        <div class="bg-gradient-to-br from-[#00A8E1] to-[#0088b8] p-6 text-white">
+                            <div class="text-5xl mb-3">📦</div>
+                            <h3 class="text-xl font-bold">Gestion des Stocks</h3>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-gray-600 mb-4">
+                                Optimisez la gestion des stocks et des approvisionnements en entreprise.
+                            </p>
+                            <ul class="space-y-2 text-sm text-gray-700">
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Inventaire et suivi
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Optimisation des stocks
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Logiciels de gestion
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Formation 8: Ressources humaines -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift">
+                        <div class="bg-gradient-to-br from-[#00A8E1] to-[#0088b8] p-6 text-white">
+                            <div class="text-5xl mb-3">👥</div>
+                            <h3 class="text-xl font-bold">Ressources Humaines</h3>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-gray-600 mb-4">
+                                Gérez le capital humain et développez les talents dans l'entreprise.
+                            </p>
+                            <ul class="space-y-2 text-sm text-gray-700">
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Recrutement
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Gestion de la paie
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Droit du travail
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+            
+            <!-- CONTENU INFORMATIQUE -->
+            <div id="content-info" class="tab-content hidden">
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+                    
+                    <!-- Formation 1: Maintenance informatique -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift">
+                        <div class="bg-gradient-to-br from-[#00A8E1] to-[#0088b8] p-6 text-white">
+                            <div class="text-5xl mb-3">🔧</div>
+                            <h3 class="text-xl font-bold">Maintenance Informatique</h3>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-gray-600 mb-4">
+                                Devenez expert en dépannage et maintenance des systèmes informatiques.
+                            </p>
+                            <ul class="space-y-2 text-sm text-gray-700">
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Montage PC
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Dépannage hardware
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Installation logiciels
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Formation 2: Réseaux informatique -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift">
+                        <div class="bg-gradient-to-br from-[#00A8E1] to-[#0088b8] p-6 text-white">
+                            <div class="text-5xl mb-3">🌐</div>
+                            <h3 class="text-xl font-bold">Réseaux Informatique</h3>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-gray-600 mb-4">
+                                Maîtrisez la configuration et l'administration des réseaux d'entreprise.
+                            </p>
+                            <ul class="space-y-2 text-sm text-gray-700">
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Configuration réseau
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Sécurité informatique
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Administration serveurs
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Formation 3: Marketing digital -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift">
+                        <div class="bg-gradient-to-br from-[#00A8E1] to-[#0088b8] p-6 text-white">
+                            <div class="text-5xl mb-3">📱</div>
+                            <h3 class="text-xl font-bold">Marketing Digital</h3>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-gray-600 mb-4">
+                                Développez des stratégies marketing efficaces sur les canaux digitaux.
+                            </p>
+                            <ul class="space-y-2 text-sm text-gray-700">
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    SEO / SEA
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Réseaux sociaux
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Content marketing
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Formation 4: Infographie 2D/3D -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift">
+                        <div class="bg-gradient-to-br from-[#00A8E1] to-[#0088b8] p-6 text-white">
+                            <div class="text-5xl mb-3">🎨</div>
+                            <h3 class="text-xl font-bold">Infographie 2D/3D</h3>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-gray-600 mb-4">
+                                Créez des visuels professionnels en 2D et modélisez en 3D.
+                            </p>
+                            <ul class="space-y-2 text-sm text-gray-700">
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Photoshop, Illustrator
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Modélisation 3D
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Design graphique
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Formation 5: Montage audio-visuel -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift">
+                        <div class="bg-gradient-to-br from-[#00A8E1] to-[#0088b8] p-6 text-white">
+                            <div class="text-5xl mb-3">🎬</div>
+                            <h3 class="text-xl font-bold">Montage Audio-Visuel</h3>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-gray-600 mb-4">
+                                Maîtrisez le montage vidéo et la production de contenus multimédia.
+                            </p>
+                            <ul class="space-y-2 text-sm text-gray-700">
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Montage vidéo
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Effets spéciaux
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Production audio
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Formation 6: Développement logiciel -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift">
+                        <div class="bg-gradient-to-br from-[#00A8E1] to-[#0088b8] p-6 text-white">
+                            <div class="text-5xl mb-3">⚙️</div>
+                            <h3 class="text-xl font-bold">Développement Logiciel</h3>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-gray-600 mb-4">
+                                Créez des applications desktop et devenez développeur logiciel.
+                            </p>
+                            <ul class="space-y-2 text-sm text-gray-700">
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Langages de programmation
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Bases de données
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Applications desktop
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Formation 7: Webmaster -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift">
+                        <div class="bg-gradient-to-br from-[#00A8E1] to-[#0088b8] p-6 text-white">
+                            <div class="text-5xl mb-3">🌍</div>
+                            <h3 class="text-xl font-bold">Webmaster</h3>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-gray-600 mb-4">
+                                Développez et gérez des sites web professionnels de A à Z.
+                            </p>
+                            <ul class="space-y-2 text-sm text-gray-700">
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    HTML, CSS, JavaScript
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    CMS (WordPress)
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Référencement web
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Formation 8: Architecture 3D -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift">
+                        <div class="bg-gradient-to-br from-[#00A8E1] to-[#0088b8] p-6 text-white">
+                            <div class="text-5xl mb-3">🏢</div>
+                            <h3 class="text-xl font-bold">Architecture 3D</h3>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-gray-600 mb-4">
+                                Créez des modèles architecturaux 3D et des rendus photoréalistes.
+                            </p>
+                            <ul class="space-y-2 text-sm text-gray-700">
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    AutoCAD, SketchUp
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Modélisation 3D
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#00A8E1] mr-2">✓</span>
+                                    Rendu et visualisation
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== DÉBOUCHÉS ==================== -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-5xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 text-center mb-12">
+                    Débouchés Professionnels
+                </h2>
+                
+                <div class="grid md:grid-cols-2 gap-8">
+                    
+                    <!-- Débouchés Gestion -->
+                    <div class="bg-blue-50 p-8 rounded-xl">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                            <span class="text-4xl mr-3">📊</span>
+                            Filières Gestion
+                        </h3>
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex items-start">
+                                <span class="text-[#00A8E1] mr-2 mt-1">→</span>
+                                PME et grandes entreprises
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-[#00A8E1] mr-2 mt-1">→</span>
+                                Cabinets comptables
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-[#00A8E1] mr-2 mt-1">→</span>
+                                Agences en douane
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-[#00A8E1] mr-2 mt-1">→</span>
+                                Sociétés de logistique
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-[#00A8E1] mr-2 mt-1">→</span>
+                                Administrations publiques
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-[#00A8E1] mr-2 mt-1">→</span>
+                                ONG et projets internationaux
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Débouchés Informatique -->
+                    <div class="bg-blue-50 p-8 rounded-xl">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                            <span class="text-4xl mr-3">💻</span>
+                            Filières Informatique
+                        </h3>
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex items-start">
+                                <span class="text-[#00A8E1] mr-2 mt-1">→</span>
+                                Agences web et digitales
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-[#00A8E1] mr-2 mt-1">→</span>
+                                Start-ups technologiques
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-[#00A8E1] mr-2 mt-1">→</span>
+                                Sociétés de développement
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-[#00A8E1] mr-2 mt-1">→</span>
+                                Studios de création
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-[#00A8E1] mr-2 mt-1">→</span>
+                                Services informatiques
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-[#00A8E1] mr-2 mt-1">→</span>
+                                Freelance et entrepreneuriat
+                            </li>
+                        </ul>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== CTA ==================== -->
+    <section class="py-16 bg-gradient-to-r from-[#00A8E1] to-[#0088b8]">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto text-center text-white">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">
+                    Prêt à Lancer votre Carrière ?
+                </h2>
+                <p class="text-xl mb-8">
+                    Rejoignez-nous pour la rentrée du 5 janvier 2026
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="contact.html" class="bg-white text-[#00A8E1] px-8 py-4 rounded-lg text-lg font-semibold hover:bg-gray-100 transition shadow-lg">
+                        S'inscrire Maintenant
+                    </a>
+                    <a href="tel:+237679409853" class="bg-[#FDB913] text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-[#e5a510] transition shadow-lg">
+                        📞 Contactez-nous
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-gray-900 text-gray-300 pt-12 pb-6">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                
+                <div>
+                    <div class="bg-gradient-to-r from-[#FDB913] to-[#00A8E1] text-white font-bold text-2xl px-4 py-2 rounded-lg inline-block mb-4">
+                        IFPS
+                    </div>
+                    <p class="text-gray-400 mb-4">
+                        Le Succès à portée de main
+                    </p>
+                    <p class="text-sm text-gray-500">
+                        Institut de Formation Professionnelle reconnu par le Ministère de l'Emploi
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-4">Liens Rapides</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="hover:text-[#FDB913] transition">Accueil</a></li>
+                        <li><a href="formations-techniques.html" class="hover:text-[#FDB913] transition">Formations Techniques</a></li>
+                        <li><a href="formations-paramedicales.html" class="hover:text-[#FDB913] transition">Formations Paramédicales</a></li>
+                        <li><a href="formations-gestion.html" class="hover:text-[#FDB913] transition">Gestion & Informatique</a></li>
+                        <li><a href="about.html" class="hover:text-[#FDB913] transition">À propos</a></li>
+                        <li><a href="contact.html" class="hover:text-[#FDB913] transition">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-4">Nos Formations</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-start">
+                            <span class="text-[#FDB913] mr-2">→</span>
+                            Conduite d'Engins
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-[#B83A3A] mr-2">→</span>
+                            Soins Infirmiers
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-[#00A8E1] mr-2">→</span>
+                            Comptabilité
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-[#00A8E1] mr-2">→</span>
+                            Développement Web
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-[#00A8E1] mr-2">→</span>
+                            Marketing Digital
+                        </li>
+                        <li class="text-[#FDB913] font-semibold">+ 20 autres formations</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-4">Nous Contacter</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start">
+                            <span class="text-[#FDB913] mr-2">📍</span>
+                            <span>Douala, Marché Dakar (Maeture)<br>Cameroun</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-[#FDB913] mr-2">📞</span>
+                            <a href="tel:+237679409853" class="hover:text-[#FDB913] transition">+237 679 40 98 53</a>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-[#FDB913] mr-2">📞</span>
+                            <a href="tel:+237656081467" class="hover:text-[#FDB913] transition">+237 656 08 14 67</a>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-[#FDB913] mr-2">📅</span>
+                            <span class="font-semibold text-white">Rentrée : 5 Janvier 2026</span>
+                        </li>
+                    </ul>
+                    
+                    <div class="mt-4 space-y-2">
+                        <a href="https://wa.me/237679409853" target="_blank" class="flex items-center justify-center bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition text-sm">
+                            <span class="mr-2">💬</span> WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 pt-6">
+                <div class="flex flex-col md:flex-row justify-between items-center text-sm">
+                    <p class="text-gray-500 mb-4 md:mb-0">
+                        © 2025 IFPS "Le Succès" - Tous droits réservés
+                    </p>
+                    <p class="text-gray-500">
+                        Arrêté N°006550/MINEFOP/SG/DFOP/DSGSF/CSACD/CBACN
+                    </p>
+                </div>
+                <div class="text-center mt-4 text-xs text-gray-600">
+                    <a href="#" class="hover:text-[#FDB913] transition">Mentions légales</a> | 
+                    <a href="#" class="hover:text-[#FDB913] transition">Politique de confidentialité</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        // Menu mobile toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+        });
+        
+        // Gestion des onglets
+        const tabGestion = document.getElementById('tab-gestion');
+        const tabInfo = document.getElementById('tab-info');
+        const contentGestion = document.getElementById('content-gestion');
+        const contentInfo = document.getElementById('content-info');
+        
+        tabGestion.addEventListener('click', () => {
+            tabGestion.classList.add('active');
+            tabInfo.classList.remove('active');
+            contentGestion.classList.remove('hidden');
+            contentInfo.classList.add('hidden');
+        });
+        
+        tabInfo.addEventListener('click', () => {
+            tabInfo.classList.add('active');
+            tabGestion.classList.remove('active');
+            contentInfo.classList.remove('hidden');
+            contentGestion.classList.add('hidden');
+        });
+        
+        // Animation au scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+        
+        document.querySelectorAll('.hover-lift').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+    </script>
+    
+</body>
+</html>

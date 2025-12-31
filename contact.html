@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contactez l'IFPS Le Succès - Inscriptions et Renseignements">
+    <title>Contact - IFPS Le Succès</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        @layer base {
+            body {
+                font-family: 'Inter', sans-serif;
+            }
+            h1, h2, h3, h4, h5, h6 {
+                font-family: 'Poppins', sans-serif;
+            }
+        }
+        
+        .mobile-menu {
+            transition: max-height 0.3s ease-in-out;
+            max-height: 0;
+            overflow: hidden;
+        }
+        
+        .mobile-menu.active {
+            max-height: 500px;
+        }
+        
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    
+     <!-- ==================== HEADER ==================== -->
+    <header class="bg-white shadow-md sticky top-0 z-50   flex justify-content items-center">
+        <div class="container mx-auto px-4">
+            <nav class="flex items-center justify-between py-4">
+                
+                <!-- Logo -->
+               
+                    <div class=" text-white font-bold text-2xl px-4 py-2 rounded-lg  h-12 w-24 flex justify-left items-center  ">
+                       <img src="/assets/images/logo/WhatsApp Image 2025-12-29 at 11.42.17 (1).jpeg"  alt="">
+                    </div>
+            
+
+                
+                <div class="hidden lg:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-[#00A8E1] font-medium transition">Accueil</a>
+                    
+                    <div class="relative group">
+                        <button class="text-gray-700 hover:text-[#00A8E1] font-medium flex items-center transition">
+                            Formations
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </button>
+                        <div class="absolute left-0 mt-2 w-64 bg-white rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300">
+                            <a href="formations-techniques.html" class="block px-4 py-3 text-gray-700 hover:bg-[#FDB913] hover:text-white transition rounded-t-lg">Formations Techniques</a>
+                            <a href="formations-paramedicales.html" class="block px-4 py-3 text-gray-700 hover:bg-[#B83A3A] hover:text-white transition">Formations Paramédicales</a>
+                            <a href="formations-gestion.html" class="block px-4 py-3 text-gray-700 hover:bg-[#00A8E1] hover:text-white transition rounded-b-lg">Gestion & Informatique</a>
+                        </div>
+                    </div>
+                    
+                    <a href="about.html" class="text-gray-700 hover:text-[#00A8E1] font-medium transition">À propos</a>
+                    <a href="contact.html" class="text-gray-700 hover:text-[#00A8E1] font-medium transition">Contact</a>
+                    
+                    <a href="contact.html" class="bg-[#FDB913] text-white px-6 py-2 rounded-lg font-semibold hover:bg-[#e5a510] transition shadow-md">
+                        S'inscrire
+                    </a>
+                </div>
+                
+                <button id="mobile-menu-btn" class="lg:hidden text-gray-700 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </nav>
+            
+            <div id="mobile-menu" class="mobile-menu lg:hidden bg-gray-50 rounded-lg mb-4">
+                <a href="index.html" class="block px-4 py-3 text-gray-700 hover:bg-[#00A8E1] hover:text-white transition">Accueil</a>
+                <div class="px-4 py-2 text-gray-500 text-sm font-semibold">Formations</div>
+                <a href="formations-techniques.html" class="block px-6 py-2 text-gray-600 hover:bg-[#FDB913] hover:text-white transition">Techniques</a>
+                <a href="formations-paramedicales.html" class="block px-6 py-2 text-gray-600 hover:bg-[#B83A3A] hover:text-white transition">Paramédicales</a>
+                <a href="formations-gestion.html" class="block px-6 py-2 text-gray-600 hover:bg-[#00A8E1] hover:text-white transition">Gestion & Informatique</a>
+                <a href="about.html" class="block px-4 py-3 text-gray-700 hover:bg-[#00A8E1] hover:text-white transition">À propos</a>
+                <a href="contact.html" class="block px-4 py-3 text-gray-700 hover:bg-[#00A8E1] hover:text-white transition">Contact</a>
+                <a href="contact.html" class="block mx-4 my-3 text-center bg-[#FDB913] text-white px-6 py-2 rounded-lg font-semibold">S'inscrire</a>
+            </div>
+        </div>
+    </header>
+    
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="bg-gradient-to-r from-[#00A8E1] to-[#0088b8] text-white py-16 md:py-24">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <h1 class="text-4xl md:text-5xl font-bold mb-6">
+                    Contactez-Nous
+                </h1>
+                <p class="text-xl md:text-2xl text-blue-50">
+                    Nous sommes là pour répondre à toutes vos questions
+                </p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== INFORMATION IMPORTANTE ==================== -->
+    <section class="py-8 bg-yellow-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto bg-white border-l-4 border-[#FDB913] p-6 rounded-lg shadow-md">
+                <div class="flex items-start">
+                    <span class="text-4xl mr-4">📅</span>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">
+                            Rentrée Académique 2026
+                        </h3>
+                        <p class="text-gray-700 mb-2">
+                            Les inscriptions sont ouvertes pour la prochaine rentrée académique du <strong class="text-[#FDB913]">5 janvier 2026</strong>.
+                        </p>
+                        <p class="text-gray-600 text-sm">
+                            Ne manquez pas cette opportunité ! Places limitées.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== SECTION PRINCIPALE ==================== -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto grid lg:grid-cols-2 gap-12">
+                
+                <!-- FORMULAIRE DE CONTACT -->
+                <div>
+                    <h2 class="text-3xl font-bold text-gray-800 mb-6">
+                        Envoyez-nous un Message
+                    </h2>
+                    <p class="text-gray-600 mb-8">
+                        Remplissez le formulaire ci-dessous et notre équipe vous répondra dans les plus brefs délais.
+                    </p>
+                    
+                    <div id="form-container">
+                        <div id="form-success" class="hidden bg-green-50 border-l-4 border-green-500 p-6 rounded-lg mb-6">
+                            <div class="flex items-start">
+                                <span class="text-3xl mr-3">✅</span>
+                                <div>
+                                    <h4 class="font-bold text-green-800 mb-2">Message envoyé avec succès !</h4>
+                                    <p class="text-green-700">
+                                        Merci pour votre message. Nous vous contacterons très bientôt.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div id="contact-form" class="space-y-6">
+                            <!-- Nom complet -->
+                            <div>
+                                <label for="nom" class="block text-gray-700 font-semibold mb-2">
+                                    Nom Complet <span class="text-red-500">*</span>
+                                </label>
+                                <input 
+                                    type="text" 
+                                    id="nom" 
+                                    name="nom"
+                                    required
+                                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#00A8E1] focus:border-transparent"
+                                    placeholder="Votre nom et prénom"
+                                >
+                            </div>
+                            
+                            <!-- Téléphone / WhatsApp -->
+                            <div>
+                                <label for="telephone" class="block text-gray-700 font-semibold mb-2">
+                                    Téléphone / WhatsApp <span class="text-red-500">*</span>
+                                </label>
+                                <input 
+                                    type="tel" 
+                                    id="telephone" 
+                                    name="telephone"
+                                    required
+                                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#00A8E1] focus:border-transparent"
+                                    placeholder="+237 6XX XX XX XX"
+                                >
+                            </div>
+                            
+                            <!-- Email -->
+                            <div>
+                                <label for="email" class="block text-gray-700 font-semibold mb-2">
+                                    Email
+                                </label>
+                                <input 
+                                    type="email" 
+                                    id="email" 
+                                    name="email"
+                                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#00A8E1] focus:border-transparent"
+                                    placeholder="votre.email@exemple.com"
+                                >
+                            </div>
+                            
+                            <!-- Formation souhaitée -->
+                            <div>
+                                <label for="formation" class="block text-gray-700 font-semibold mb-2">
+                                    Formation Souhaitée <span class="text-red-500">*</span>
+                                </label>
+                                <select 
+                                    id="formation" 
+                                    name="formation"
+                                    required
+                                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#00A8E1] focus:border-transparent"
+                                >
+                                    <option value="">-- Sélectionnez une formation --</option>
+                                    <optgroup label="Formations Techniques">
+                                        <option value="Pelle Excavatrice">Pelle Excavatrice</option>
+                                        <option value="Bulldozer">Bulldozer</option>
+                                        <option value="Pelle Chargeuse">Pelle Chargeuse</option>
+                                        <option value="Reach Stacker">Reach Stacker</option>
+                                        <option value="Tractopelle">Tractopelle</option>
+                                        <option value="Grues">Grues</option>
+                                        <option value="Niveleuse">Niveleuse</option>
+                                        <option value="Compacteur">Compacteur</option>
+                                    </optgroup>
+                                    <optgroup label="Formations Paramédicales">
+                                        <option value="Auxiliaire de vie">Auxiliaire de vie</option>
+                                        <option value="Délégué médical">Délégué médical</option>
+                                        <option value="Soins infirmiers">Soins infirmiers</option>
+                                        <option value="Aide chimiste biologiste">Aide chimiste biologiste</option>
+                                        <option value="Assistance en cabinet médical">Assistance en cabinet médical</option>
+                                        <option value="Technicien de laboratoire">Technicien de laboratoire</option>
+                                        <option value="Vendeur en pharmacie">Vendeur en pharmacie</option>
+                                    </optgroup>
+                                    <optgroup label="Filières Gestion">
+                                        <option value="Secrétariat bureautique/comptable">Secrétariat bureautique/comptable</option>
+                                        <option value="Assistant de direction">Assistant de direction</option>
+                                        <option value="Comptabilité et gestion">Comptabilité et gestion</option>
+                                        <option value="Douane et transit">Douane et transit</option>
+                                        <option value="Logistique et transport">Logistique et transport</option>
+                                        <option value="Management des projets">Management des projets</option>
+                                        <option value="Gestion des stocks">Gestion des stocks</option>
+                                        <option value="Ressources humaines">Ressources humaines</option>
+                                    </optgroup>
+                                    <optgroup label="Filières Informatique">
+                                        <option value="Maintenance informatique">Maintenance informatique</option>
+                                        <option value="Réseaux informatique">Réseaux informatique</option>
+                                        <option value="Marketing digital">Marketing digital</option>
+                                        <option value="Infographie 2D/3D">Infographie 2D/3D</option>
+                                        <option value="Montage audio-visuel">Montage audio-visuel</option>
+                                        <option value="Développement logiciel">Développement logiciel</option>
+                                        <option value="Webmaster">Webmaster</option>
+                                        <option value="Architecture 3D">Architecture 3D</option>
+                                    </optgroup>
+                                    <optgroup label="Autres">
+                                        <option value="Cours d'anglais">Cours d'anglais</option>
+                                        <option value="Auto-école">Auto-école</option>
+                                        <option value="Autre">Autre / Renseignement général</option>
+                                    </optgroup>
+                                </select>
+                            </div>
+                            
+                            <!-- Message -->
+                            <div>
+                                <label for="message" class="block text-gray-700 font-semibold mb-2">
+                                    Votre Message
+                                </label>
+                                <textarea 
+                                    id="message" 
+                                    name="message"
+                                    rows="5"
+                                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#00A8E1] focus:border-transparent resize-none"
+                                    placeholder="Décrivez votre demande ou posez vos questions..."
+                                ></textarea>
+                            </div>
+                            
+                            <!-- Bouton d'envoi -->
+                            <button 
+                                type="submit" 
+                                id="submit-btn"
+                                class="w-full bg-gradient-to-r from-[#00A8E1] to-[#0088b8] text-white px-8 py-4 rounded-lg font-semibold hover:from-[#0088b8] hover:to-[#006a93] transition shadow-lg"
+                            >
+                                📧 Envoyer le Message
+                            </button>
+                            
+                            <p class="text-sm text-gray-500 text-center">
+                                <span class="text-red-500">*</span> Champs obligatoires
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- INFORMATIONS DE CONTACT -->
+                <div>
+                    <h2 class="text-3xl font-bold text-gray-800 mb-6">
+                        Nos Coordonnées
+                    </h2>
+                    
+                    <div class="space-y-6 mb-8">
+                        
+                        <!-- Adresse -->
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 p-3 rounded-lg mr-4">
+                                <span class="text-2xl">📍</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800 mb-1">Adresse</h4>
+                                <p class="text-gray-600">
+                                    Douala, Marché Dakar (Maeture)<br>
+                                    Cameroun
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <!-- Téléphones -->
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 p-3 rounded-lg mr-4">
+                                <span class="text-2xl">📞</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800 mb-1">Téléphones</h4>
+                                <p class="text-gray-600">
+                                    <a href="tel:+237679409853" class="hover:text-[#00A8E1] transition">+237 679 40 98 53</a><br>
+                                    <a href="tel:+237656081467" class="hover:text-[#00A8E1] transition">+237 656 08 14 67</a>
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <!-- Horaires -->
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 p-3 rounded-lg mr-4">
+                                <span class="text-2xl">🕐</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800 mb-1">Horaires d'Ouverture</h4>
+                                <p class="text-gray-600">
+                                    <strong>Lundi - Vendredi :</strong> 8h00 - 17h00<br>
+                                    <strong>Samedi :</strong> 8h00 - 13h00<br>
+                                    <strong>Dimanche :</strong> Fermé
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <!-- Rentrée -->
+                        <div class="flex items-start">
+                            <div class="bg-yellow-100 p-3 rounded-lg mr-4">
+                                <span class="text-2xl">📅</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800 mb-1">Prochaine Rentrée</h4>
+                                <p class="text-gray-600">
+                                    <strong class="text-[#FDB913]">5 Janvier 2026</strong>
+                                </p>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    
+                    <!-- BOUTONS WHATSAPP -->
+                    <div class="bg-green-50 p-6 rounded-xl border-2 border-green-200 mb-8">
+                        <h3 class="font-bold text-gray-800 mb-4 flex items-center">
+                            <span class="text-2xl mr-2">💬</span>
+                            Contactez-nous sur WhatsApp
+                        </h3>
+                        <p class="text-gray-600 mb-4 text-sm">
+                            Pour une réponse rapide, écrivez-nous directement sur WhatsApp
+                        </p>
+                        <div class="space-y-3">
+                            <a 
+                                href="https://wa.me/237679409853?text=Bonjour%2C%20je%20souhaite%20obtenir%20des%20informations%20sur%20les%20formations%20à%20l'IFPS%20Le%20Succès" 
+                                target="_blank"
+                                class="flex items-center justify-center bg-green-600 text-white px-6 py-3 rounded-lg hover:bg-green-700 transition font-semibold shadow-md"
+                            >
+                                <span class="mr-2">📱</span> WhatsApp : +237 679 40 98 53
+                            </a>
+                            <a 
+                                href="https://wa.me/237656081467?text=Bonjour%2C%20je%20souhaite%20obtenir%20des%20informations%20sur%20les%20formations%20à%20l'IFPS%20Le%20Succès" 
+                                target="_blank"
+                                class="flex items-center justify-center bg-green-600 text-white px-6 py-3 rounded-lg hover:bg-green-700 transition font-semibold shadow-md"
+                            >
+                                <span class="mr-2">📱</span> WhatsApp : +237 656 08 14 67
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- CARTE GOOGLE MAPS -->
+                    <div class="bg-gray-100 rounded-xl overflow-hidden shadow-lg">
+                        <h3 class="font-bold text-gray-800 p-4 bg-white">
+                            📍 Localisation
+                        </h3>
+                        <div class="h-64 bg-gradient-to-br from-blue-100 to-blue-200 flex items-center justify-center">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3979.8644574857886!2d9.7146!3d4.0511!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNMKwMDMnMDQuMCJOIDnCsDQyJzUyLjYiRQ!5e0!3m2!1sfr!2scm!4v1234567890"
+                                width="100%" 
+                                height="256" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"
+                                class="w-full h-full"
+                            ></iframe>
+                        </div>
+                        <div class="p-4 bg-white text-center">
+                            <p class="text-sm text-gray-600">
+                                Douala, Marché Dakar (Maeture), Cameroun
+                            </p>
+                        </div>
+                    </div>
+                    
+                </div>
+                
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== FAQ RAPIDE ==================== -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl font-bold text-gray-800 text-center mb-12">
+                    Questions Fréquentes
+                </h2>
+                
+                <div class="space-y-4">
+                    
+                    <!-- Question 1 -->
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h4 class="font-bold text-gray-800 mb-2">
+                            ❓ Quand puis-je m'inscrire ?
+                        </h4>
+                        <p class="text-gray-600">
+                            Les inscriptions sont ouvertes dès maintenant pour la rentrée du 5 janvier 2026. Nous vous conseillons de vous inscrire rapidement car les places sont limitées.
+                        </p>
+                    </div>
+                    
+                    <!-- Question 2 -->
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h4 class="font-bold text-gray-800 mb-2">
+                            ❓ Quels documents dois-je fournir ?
+                        </h4>
+                        <p class="text-gray-600">
+                            Pour l'inscription, vous aurez besoin de : photocopie de votre diplôme (BEPC, CAP, BAC), acte de naissance, photos d'identité, et une lettre de motivation. Notre équipe vous guidera lors de votre visite.
+                        </p>
+                    </div>
+                    
+                    <!-- Question 3 -->
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h4 class="font-bold text-gray-800 mb-2">
+                            ❓ Les diplômes sont-ils reconnus ?
+                        </h4>
+                        <p class="text-gray-600">
+                            Oui, tous nos diplômes (AQP, CQP, DQP) sont reconnus par le Ministère de l'Emploi et de la Formation Professionnelle du Cameroun (Arrêté N°006550/MINEFOP).
+                        </p>
+                    </div>
+                    
+                    <!-- Question 4 -->
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h4 class="font-bold text-gray-800 mb-2">
+                            ❓ Proposez-vous des facilités de paiement ?
+                        </h4>
+                        <p class="text-gray-600">
+                            Oui, nous proposons des facilités de paiement pour permettre au plus grand nombre d'accéder à nos formations. Contactez-nous pour discuter des modalités adaptées à votre situation.
+                        </p>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-gray-900 text-gray-300 pt-12 pb-6">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                
+                <div>
+                    <div class="bg-gradient-to-r from-[#FDB913] to-[#00A8E1] text-white font-bold text-2xl px-4 py-2 rounded-lg inline-block mb-4">
+                        IFPS
+                    </div>
+                    <p class="text-gray-400 mb-4">
+                        Le Succès à portée de main
+                    </p>
+                    <p class="text-sm text-gray-500">
+                        Institut de Formation Professionnelle reconnu par le Ministère de l'Emploi
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-4">Liens Rapides</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="hover:text-[#FDB913] transition">Accueil</a></li>
+                        <li><a href="formations-techniques.html" class="hover:text-[#FDB913] transition">Formations Techniques</a></li>
+                        <li><a href="formations-paramedicales.html" class="hover:text-[#FDB913] transition">Formations Paramédicales</a></li>
+                        <li><a href="formations-gestion.html" class="hover:text-[#FDB913] transition">Gestion & Informatique</a></li>
+                        <li><a href="about.html" class="hover:text-[#FDB913] transition">À propos</a></li>
+                        <li><a href="contact.html" class="hover:text-[#FDB913] transition">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-4">Nos Formations</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-start">
+                            <span class="text-[#FDB913] mr-2">→</span>
+                            Conduite d'Engins
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-[#B83A3A] mr-2">→</span>
+                            Soins Infirmiers
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-[#00A8E1] mr-2">→</span>
+                            Comptabilité
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-[#00A8E1] mr-2">→</span>
+                            Développement Web
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-[#00A8E1] mr-2">→</span>
+                            Marketing Digital
+                        </li>
+                        <li class="text-[#FDB913] font-semibold">+ 20 autres formations</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-4">Nous Contacter</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start">
+                            <span class="text-[#FDB913] mr-2">📍</span>
+                            <span>Douala, Marché Dakar (Maeture)<br>Cameroun</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-[#FDB913] mr-2">📞</span>
+                            <a href="tel:+237679409853" class="hover:text-[#FDB913] transition">+237 679 40 98 53</a>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-[#FDB913] mr-2">📞</span>
+                            <a href="tel:+237656081467" class="hover:text-[#FDB913] transition">+237 656 08 14 67</a>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-[#FDB913] mr-2">📅</span>
+                            <span class="font-semibold text-white">Rentrée : 5 Janvier 2026</span>
+                        </li>
+                    </ul>
+                    
+                    <div class="mt-4 space-y-2">
+                        <a href="https://wa.me/237679409853" target="_blank" class="flex items-center justify-center bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition text-sm">
+                            <span class="mr-2">💬</span> WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 pt-6">
+                <div class="flex flex-col md:flex-row justify-between items-center text-sm">
+                    <p class="text-gray-500 mb-4 md:mb-0">
+                        © 2025 IFPS "Le Succès" - Tous droits réservés
+                    </p>
+                    <p class="text-gray-500">
+                        Arrêté N°006550/MINEFOP/SG/DFOP/DSGSF/CSACD/CBACN
+                    </p>
+                </div>
+                <div class="text-center mt-4 text-xs text-gray-600">
+                    <a href="#" class="hover:text-[#FDB913] transition">Mentions légales</a> | 
+                    <a href="#" class="hover:text-[#FDB913] transition">Politique de confidentialité</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        // Menu mobile toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+        });
+        
+        // Gestion du formulaire de contact
+        const contactForm = document.getElementById('contact-form');
+        const submitBtn = document.getElementById('submit-btn');
+        const formSuccess = document.getElementById('form-success');
+        
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Récupération des valeurs
+            const nom = document.getElementById('nom').value;
+            const telephone = document.getElementById('telephone').value;
+            const email = document.getElementById('email').value;
+            const formation = document.getElementById('formation').value;
+            const message = document.getElementById('message').value;
+            
+            // Validation basique
+            if (!nom || !telephone || !formation) {
+                alert('Veuillez remplir tous les champs obligatoires.');
+                return;
+            }
+            
+            // Simulation d'envoi (dans un vrai projet, ici vous feriez un appel API)
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '⏳ Envoi en cours...';
+            
+            // Simule un délai d'envoi
+            setTimeout(() => {
+                // Afficher le message de succès
+                formSuccess.classList.remove('hidden');
+                contactForm.style.display = 'none';
+                
+                // Optionnel : Redirection WhatsApp avec les infos
+                const whatsappMessage = `Bonjour, je m'appelle ${nom}. Je suis intéressé(e) par la formation "${formation}". ${message ? 'Message: ' + message : ''}`;
+                const whatsappUrl = `https://wa.me/237679409853?text=${encodeURIComponent(whatsappMessage)}`;
+                
+                // Scroll vers le message de succès
+                formSuccess.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                
+                // Reset du formulaire après 3 secondes
+                setTimeout(() => {
+                    contactForm.reset();
+                    submitBtn.disabled = false;
+                    submitBtn.innerHTML = '📧 Envoyer le Message';
+                }, 3000);
+                
+            }, 1500);
+        });
+    </script>
+    
+</body>
+</html>

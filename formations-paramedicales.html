@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formations paramédicales - IFPS Le Succès">
+    <title>Formations Paramédicales - IFPS Le Succès</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        @layer base {
+            body {
+                font-family: 'Inter', sans-serif;
+            }
+            h1, h2, h3, h4, h5, h6 {
+                font-family: 'Poppins', sans-serif;
+            }
+        }
+        
+        .mobile-menu {
+            transition: max-height 0.3s ease-in-out;
+            max-height: 0;
+            overflow: hidden;
+        }
+        
+        .mobile-menu.active {
+            max-height: 500px;
+        }
+        
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    
+    <!-- ==================== HEADER ==================== -->
+    <header class="bg-white shadow-md sticky top-0 z-50   flex justify-content items-center">
+        <div class="container mx-auto px-4">
+            <nav class="flex items-center justify-between py-4">
+                
+                <!-- Logo -->
+               
+                    <div class=" text-white font-bold text-2xl px-4 py-2 rounded-lg  h-12 w-24 flex justify-left items-center  ">
+                       <img src="/assets/images/logo/WhatsApp Image 2025-12-29 at 11.42.17 (1).jpeg"  alt="">
+                    </div>
+            
+
+                
+                <div class="hidden lg:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-[#00A8E1] font-medium transition">Accueil</a>
+                    
+                    <div class="relative group">
+                        <button class="text-gray-700 hover:text-[#00A8E1] font-medium flex items-center transition">
+                            Formations
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </button>
+                        <div class="absolute left-0 mt-2 w-64 bg-white rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300">
+                            <a href="formations-techniques.html" class="block px-4 py-3 text-gray-700 hover:bg-[#FDB913] hover:text-white transition rounded-t-lg">Formations Techniques</a>
+                            <a href="formations-paramedicales.html" class="block px-4 py-3 text-gray-700 hover:bg-[#B83A3A] hover:text-white transition">Formations Paramédicales</a>
+                            <a href="formations-gestion.html" class="block px-4 py-3 text-gray-700 hover:bg-[#00A8E1] hover:text-white transition rounded-b-lg">Gestion & Informatique</a>
+                        </div>
+                    </div>
+                    
+                    <a href="about.html" class="text-gray-700 hover:text-[#00A8E1] font-medium transition">À propos</a>
+                    <a href="contact.html" class="text-gray-700 hover:text-[#00A8E1] font-medium transition">Contact</a>
+                    
+                    <a href="contact.html" class="bg-[#FDB913] text-white px-6 py-2 rounded-lg font-semibold hover:bg-[#e5a510] transition shadow-md">
+                        S'inscrire
+                    </a>
+                </div>
+                
+                <button id="mobile-menu-btn" class="lg:hidden text-gray-700 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </nav>
+            
+            <div id="mobile-menu" class="mobile-menu lg:hidden bg-gray-50 rounded-lg mb-4">
+                <a href="index.html" class="block px-4 py-3 text-gray-700 hover:bg-[#00A8E1] hover:text-white transition">Accueil</a>
+                <div class="px-4 py-2 text-gray-500 text-sm font-semibold">Formations</div>
+                <a href="formations-techniques.html" class="block px-6 py-2 text-gray-600 hover:bg-[#FDB913] hover:text-white transition">Techniques</a>
+                <a href="formations-paramedicales.html" class="block px-6 py-2 text-gray-600 hover:bg-[#B83A3A] hover:text-white transition">Paramédicales</a>
+                <a href="formations-gestion.html" class="block px-6 py-2 text-gray-600 hover:bg-[#00A8E1] hover:text-white transition">Gestion & Informatique</a>
+                <a href="about.html" class="block px-4 py-3 text-gray-700 hover:bg-[#00A8E1] hover:text-white transition">À propos</a>
+                <a href="contact.html" class="block px-4 py-3 text-gray-700 hover:bg-[#00A8E1] hover:text-white transition">Contact</a>
+                <a href="contact.html" class="block mx-4 my-3 text-center bg-[#FDB913] text-white px-6 py-2 rounded-lg font-semibold">S'inscrire</a>
+            </div>
+        </div>
+    </header>
+    
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="bg-gradient-to-r from-[#B83A3A] to-[#9a2f2f] text-white py-16 md:py-24">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <div class="text-6xl mb-6">⚕️</div>
+                <h1 class="text-4xl md:text-5xl font-bold mb-6">
+                    Formations Paramédicales
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 text-red-50">
+                    Rejoignez le secteur de la santé et contribuez au bien-être de la population
+                </p>
+                <a href="contact.html" class="inline-block bg-white text-[#B83A3A] px-8 py-4 rounded-lg text-lg font-semibold hover:bg-gray-100 transition shadow-lg">
+                    S'inscrire à une Formation
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== PRÉSENTATION ==================== -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-red-50 border-l-4 border-[#B83A3A] p-6 rounded-lg mb-12">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-4">
+                        Pourquoi choisir nos formations paramédicales ?
+                    </h2>
+                    <p class="text-gray-700 leading-relaxed">
+                        Le secteur de la santé au Cameroun connaît une demande croissante de professionnels qualifiés. Nos formations paramédicales vous préparent à exercer dans les hôpitaux, cliniques, cabinets médicaux, pharmacies et laboratoires. Avec des diplômes reconnus (AQP, CQP, DQP) et une formation pratique de qualité, vous êtes assurés d'une insertion professionnelle rapide dans un domaine noble et valorisant.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== INFORMATIONS GÉNÉRALES ==================== -->
+    <section class="py-12 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-5xl mx-auto">
+                <div class="grid md:grid-cols-3 gap-8 mb-12">
+                    
+                    <!-- Durée -->
+                    <div class="text-center">
+                        <div class="bg-red-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="text-4xl">⏱️</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">Durée</h3>
+                        <p class="text-gray-600 font-semibold text-lg">
+                            1 an
+                        </p>
+                    </div>
+                    
+                    <!-- Niveau requis -->
+                    <div class="text-center">
+                        <div class="bg-red-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="text-4xl">📋</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">Niveau Requis</h3>
+                        <p class="text-gray-600">
+                            BEPC, CAP, PROB, BAC et plus
+                        </p>
+                    </div>
+                    
+                    <!-- Diplômes -->
+                    <div class="text-center">
+                        <div class="bg-red-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="text-4xl">🎓</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">Diplômes Délivrés</h3>
+                        <p class="text-gray-600 font-semibold">
+                            AQP, CQP, DQP
+                        </p>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== LISTE DES FORMATIONS ==================== -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 text-center mb-12">
+                Nos 7 Formations Paramédicales
+            </h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+                
+                <!-- Formation 1: Auxiliaire de vie -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift border-2 border-red-100">
+                    <div class="bg-gradient-to-br from-[#B83A3A] to-[#9a2f2f] p-6 text-white">
+                        <div class="text-5xl mb-3">👵</div>
+                        <h3 class="text-xl font-bold">Auxiliaire de Vie</h3>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600 mb-4">
+                            Accompagnez et aidez les personnes âgées ou en situation de dépendance dans leur quotidien.
+                        </p>
+                        <ul class="space-y-2 text-sm text-gray-700">
+                            <li class="flex items-start">
+                                <span class="text-[#B83A3A] mr-2">✓</span>
+                                Soins d'hygiène et de confort
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-[#B83A3A] mr-2">✓</span>
+                                Accompagnement quotidien
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-[#B83A3A] mr-2">✓</span>
+                                Aide aux gestes de la vie
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Formation 2: Délégué médical -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift border-2 border-red-100">
+                    <div class="bg-gradient-to-br from-[#B83A3A] to-[#9a2f2f] p-6 text-white">
+                        <div class="text-5xl mb-3">💼</div>
+                        <h3 class="text-xl font-bold">Délégué Médical</h3>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600 mb-4">
+                            Devenez le lien entre les laboratoires pharmaceutiques et les professionnels de santé.
+                        </p>
+                        <ul class="space-y-2 text-sm text-gray-700">
+                            <li class="flex items-start">
+                                <span class="text-[#B83A3A] mr-2">✓</span>
+                                Promotion de produits médicaux
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-[#B83A3A] mr-2">✓</span>
+                                Visite des professionnels
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-[#B83A3A] mr-2">✓</span>
+                                Marketing pharmaceutique
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Formation 3: Soins infirmiers -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift border-2 border-red-100">
+                    <div class="bg-gradient-to-br from-[#B83A3A] to-[#9a2f2f] p-6 text-white">
+                        <div class="text-5xl mb-3">💉</div>
+                        <h3 class="text-xl font-bold">Soins Infirmiers</h3>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600 mb-4">
+                            Formation complète pour devenir infirmier(ère) et dispenser des soins aux patients.
+                        </p>
+                        <ul class="space-y-2 text-sm text-gray-700">
+                            <li class="flex items-start">
+                                <span class="text-[#B83A3A] mr-2">✓</span>
+                                Soins de base et techniques
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-[#B83A3A] mr-2">✓</span>
+                                Surveillance des patients
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-[#B83A3A] mr-2">✓</span>
+                                Administration de traitements
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Formation 4: Aide chimiste biologiste -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift border-2 border-red-100">
+                    <div class="bg-gradient-to-br from-[#B83A3A] to-[#9a2f2f] p-6 text-white">
+                        <div class="text-5xl mb-3">🧪</div>
+                        <h3 class="text-xl font-bold">Aide Chimiste Biologiste</h3>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600 mb-4">
+                            Assistez les biologistes dans les analyses médicales et la manipulation des échantillons.
+                        </p>
+                        <ul class="space-y-2 text-sm text-gray-700">
+                            <li class="flex items-start">
+                                <span class="text-[#B83A3A] mr-2">✓</span>
+                                Analyses en laboratoire
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-[#B83A3A] mr-2">✓</span>
+                                Manipulation d'échantillons
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-[#B83A3A] mr-2">✓</span>
+                                Contrôle qualité
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Formation 5: Assistance en cabinet médical -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift border-2 border-red-100">
+                    <div class="bg-gradient-to-br from-[#B83A3A] to-[#9a2f2f] p-6 text-white">
+                        <div class="text-5xl mb-3">🩺</div>
+                        <h3 class="text-xl font-bold">Assistance en Cabinet Médical</h3>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600 mb-4">
+                            Devenez l'assistant(e) indispensable dans les cabinets médicaux et centres de santé.
+                        </p>
+                        <ul class="space-y-2 text-sm text-gray-700">
+                            <li class="flex items-start">
+                                <span class="text-[#B83A3A] mr-2">✓</span>
+                                Accueil des patients
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-[#B83A3A] mr-2">✓</span>
+                                Gestion administrative
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-[#B83A3A] mr-2">✓</span>
+                                Assistance aux soins
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Formation 6: Technicien de laboratoire -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift border-2 border-red-100">
+                    <div class="bg-gradient-to-br from-[#B83A3A] to-[#9a2f2f] p-6 text-white">
+                        <div class="text-5xl mb-3">🔬</div>
+                        <h3 class="text-xl font-bold">Technicien de Laboratoire</h3>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600 mb-4">
+                            Spécialisez-vous dans les analyses médicales et la biologie clinique.
+                        </p>
+                        <ul class="space-y-2 text-sm text-gray-700">
+                            <li class="flex items-start">
+                                <span class="text-[#B83A3A] mr-2">✓</span>
+                                Analyses biologiques
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-[#B83A3A] mr-2">✓</span>
+                                Utilisation d'appareils
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-[#B83A3A] mr-2">✓</span>
+                                Interprétation des résultats
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Formation 7: Vendeur en pharmacie -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift border-2 border-red-100">
+                    <div class="bg-gradient-to-br from-[#B83A3A] to-[#9a2f2f] p-6 text-white">
+                        <div class="text-5xl mb-3">💊</div>
+                        <h3 class="text-xl font-bold">Vendeur en Pharmacie</h3>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600 mb-4">
+                            Formez-vous à la vente de produits pharmaceutiques et aux conseils aux clients.
+                        </p>
+                        <ul class="space-y-2 text-sm text-gray-700">
+                            <li class="flex items-start">
+                                <span class="text-[#B83A3A] mr-2">✓</span>
+                                Connaissance des médicaments
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-[#B83A3A] mr-2">✓</span>
+                                Conseil aux patients
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-[#B83A3A] mr-2">✓</span>
+                                Gestion des stocks
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== CONTENU DE LA FORMATION ==================== -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-5xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 text-center mb-12">
+                    Programme de Formation
+                </h2>
+                
+                <div class="bg-white rounded-xl p-8 shadow-lg">
+                    <div class="grid md:grid-cols-2 gap-8">
+                        
+                        <!-- Formation théorique -->
+                        <div>
+                            <h3 class="font-bold text-xl text-gray-800 mb-4 flex items-center">
+                                <span class="text-[#B83A3A] text-3xl mr-3">📚</span>
+                                Formation Théorique
+                            </h3>
+                            <ul class="space-y-3 text-gray-700">
+                                <li class="flex items-start">
+                                    <span class="text-[#B83A3A] mr-2 mt-1">•</span>
+                                    Anatomie et physiologie humaine
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#B83A3A] mr-2 mt-1">•</span>
+                                    Pathologies et maladies courantes
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#B83A3A] mr-2 mt-1">•</span>
+                                    Hygiène et asepsie
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#B83A3A] mr-2 mt-1">•</span>
+                                    Pharmacologie de base
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#B83A3A] mr-2 mt-1">•</span>
+                                    Éthique et déontologie médicale
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#B83A3A] mr-2 mt-1">•</span>
+                                    Communication avec les patients
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Formation pratique -->
+                        <div>
+                            <h3 class="font-bold text-xl text-gray-800 mb-4 flex items-center">
+                                <span class="text-[#B83A3A] text-3xl mr-3">🏥</span>
+                                Formation Pratique
+                            </h3>
+                            <ul class="space-y-3 text-gray-700">
+                                <li class="flex items-start">
+                                    <span class="text-[#B83A3A] mr-2 mt-1">•</span>
+                                    Stages en hôpitaux et cliniques
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#B83A3A] mr-2 mt-1">•</span>
+                                    Pratique des gestes techniques
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#B83A3A] mr-2 mt-1">•</span>
+                                    Manipulation du matériel médical
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#B83A3A] mr-2 mt-1">•</span>
+                                    Prise en charge des patients
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#B83A3A] mr-2 mt-1">•</span>
+                                    Travaux pratiques en laboratoire
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="text-[#B83A3A] mr-2 mt-1">•</span>
+                                    Simulations de situations réelles
+                                </li>
+                            </ul>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== DÉBOUCHÉS ==================== -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 text-center mb-8">
+                    Débouchés Professionnels
+                </h2>
+                <p class="text-center text-gray-600 mb-12 text-lg">
+                    Le secteur de la santé recrute en permanence
+                </p>
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-red-50 p-6 rounded-lg border-l-4 border-[#B83A3A]">
+                        <h4 class="font-bold text-lg text-gray-800 mb-3">🏥 Hôpitaux et Cliniques</h4>
+                        <p class="text-gray-600">
+                            Structures publiques et privées, centres hospitaliers universitaires, cliniques spécialisées
+                        </p>
+                    </div>
+                    <div class="bg-red-50 p-6 rounded-lg border-l-4 border-[#B83A3A]">
+                        <h4 class="font-bold text-lg text-gray-800 mb-3">🔬 Laboratoires d'Analyses</h4>
+                        <p class="text-gray-600">
+                            Laboratoires médicaux, centres d'analyses biologiques, laboratoires de recherche
+                        </p>
+                    </div>
+                    <div class="bg-red-50 p-6 rounded-lg border-l-4 border-[#B83A3A]">
+                        <h4 class="font-bold text-lg text-gray-800 mb-3">💊 Pharmacies</h4>
+                        <p class="text-gray-600">
+                            Officines pharmaceutiques, pharmacies d'hôpitaux, chaînes de pharmacies
+                        </p>
+                    </div>
+                    <div class="bg-red-50 p-6 rounded-lg border-l-4 border-[#B83A3A]">
+                        <h4 class="font-bold text-lg text-gray-800 mb-3">🏡 Soins à Domicile</h4>
+                        <p class="text-gray-600">
+                            Services d'aide à domicile, structures d'accompagnement des personnes âgées
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== POURQUOI CHOISIR IFPS ==================== -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 text-center mb-12">
+                    Pourquoi Choisir l'IFPS pour vos Études Paramédicales ?
+                </h2>
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <div class="text-4xl mb-3">✅</div>
+                        <h4 class="font-bold text-lg mb-2">Diplômes Reconnus</h4>
+                        <p class="text-gray-600">Nos diplômes AQP, CQP et DQP sont reconnus par le Ministère de l'Emploi</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <div class="text-4xl mb-3">👨‍⚕️</div>
+                        <h4 class="font-bold text-lg mb-2">Formateurs Expérimentés</h4>
+                        <p class="text-gray-600">Équipe de professionnels de santé avec une expérience terrain</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <div class="text-4xl mb-3">🏥</div>
+                        <h4 class="font-bold text-lg mb-2">Stages Pratiques</h4>
+                        <p class="text-gray-600">Partenariats avec hôpitaux et cliniques pour des stages de qualité</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <div class="text-4xl mb-3">💼</div>
+                        <h4 class="font-bold text-lg mb-2">Insertion Professionnelle</h4>
+                        <p class="text-gray-600">Accompagnement dans la recherche d'emploi après la formation</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== CTA ==================== -->
+    <section class="py-16 bg-gradient-to-r from-[#B83A3A] to-[#9a2f2f]">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto text-center text-white">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">
+                    Prêt à Commencer votre Carrière dans la Santé ?
+                </h2>
+                <p class="text-xl mb-8">
+                    Inscrivez-vous maintenant pour la rentrée du 5 janvier 2026
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="contact.html" class="bg-white text-[#B83A3A] px-8 py-4 rounded-lg text-lg font-semibold hover:bg-gray-100 transition shadow-lg">
+                        S'inscrire Maintenant
+                    </a>
+                    <a href="tel:+237679409853" class="bg-gray-900 text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-gray-800 transition shadow-lg">
+                        📞 Contactez-nous
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-gray-900 text-gray-300 pt-12 pb-6">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                
+                <div>
+                    <div class="bg-gradient-to-r from-[#FDB913] to-[#00A8E1] text-white font-bold text-2xl px-4 py-2 rounded-lg inline-block mb-4">
+                        IFPS
+                    </div>
+                    <p class="text-gray-400 mb-4">
+                        Le Succès à portée de main
+                    </p>
+                    <p class="text-sm text-gray-500">
+                        Institut de Formation Professionnelle reconnu par le Ministère de l'Emploi
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-4">Liens Rapides</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="hover:text-[#FDB913] transition">Accueil</a></li>
+                        <li><a href="formations-techniques.html" class="hover:text-[#FDB913] transition">Formations Techniques</a></li>
+                        <li><a href="formations-paramedicales.html" class="hover:text-[#FDB913] transition">Formations Paramédicales</a></li>
+                        <li><a href="formations-gestion.html" class="hover:text-[#FDB913] transition">Gestion & Informatique</a></li>
+                        <li><a href="about.html" class="hover:text-[#FDB913] transition">À propos</a></li>
+                        <li><a href="contact.html" class="hover:text-[#FDB913] transition">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-4">Nos Formations</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-start">
+                            <span class="text-[#FDB913] mr-2">→</span>
+                            Conduite d'Engins
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-[#B83A3A] mr-2">→</span>
+                            Soins Infirmiers
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-[#00A8E1] mr-2">→</span>
+                            Comptabilité
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-[#00A8E1] mr-2">→</span>
+                            Développement Web
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-[#00A8E1] mr-2">→</span>
+                            Marketing Digital
+                        </li>
+                        <li class="text-[#FDB913] font-semibold">+ 20 autres formations</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-4">Nous Contacter</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start">
+                            <span class="text-[#FDB913] mr-2">📍</span>
+                            <span>Douala, Marché Dakar (Maeture)<br>Cameroun</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-[#FDB913] mr-2">📞</span>
+                            <a href="tel:+237679409853" class="hover:text-[#FDB913] transition">+237 679 40 98 53</a>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-[#FDB913] mr-2">📞</span>
+                            <a href="tel:+237656081467" class="hover:text-[#FDB913] transition">+237 656 08 14 67</a>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-[#FDB913] mr-2">📅</span>
+                            <span class="font-semibold text-white">Rentrée : 5 Janvier 2026</span>
+                        </li>
+                    </ul>
+                    
+                    <div class="mt-4 space-y-2">
+                        <a href="https://wa.me/237679409853" target="_blank" class="flex items-center justify-center bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition text-sm">
+                            <span class="mr-2">💬</span> WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 pt-6">
+                <div class="flex flex-col md:flex-row justify-between items-center text-sm">
+                    <p class="text-gray-500 mb-4 md:mb-0">
+                        © 2025 IFPS "Le Succès" - Tous droits réservés
+                    </p>
+                    <p class="text-gray-500">
+                        Arrêté N°006550/MINEFOP/SG/DFOP/DSGSF/CSACD/CBACN
+                    </p>
+                </div>
+                <div class="text-center mt-4 text-xs text-gray-600">
+                    <a href="#" class="hover:text-[#FDB913] transition">Mentions légales</a> | 
+                    <a href="#" class="hover:text-[#FDB913] transition">Politique de confidentialité</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        // Menu mobile toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+        });
+        
+        // Animation au scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+        
+        document.querySelectorAll('.hover-lift').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+    </script>
+    
+</body>
+</html>
